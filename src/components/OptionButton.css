@@ -1,0 +1,55 @@
+.option-button {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  background: var(--color-card);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.option-button:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.option-button.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.option-button.correct {
+  border-color: var(--color-success);
+  background: var(--color-success-light);
+}
+
+.option-button.incorrect {
+  border-color: var(--color-error);
+  background: var(--color-error-light);
+}
+
+.option-button.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.option-button:disabled {
+  cursor: not-allowed;
+}
+
+.option-text {
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.option-button.correct .option-text {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.option-button.incorrect .option-text {
+  color: var(--color-error);
+}
