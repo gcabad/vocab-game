@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { WORDS } from "@/data/words";
 import "./HomeScreen.css";
 
 export const HomeScreen = () => {
@@ -12,6 +13,12 @@ export const HomeScreen = () => {
         <p className="home-subtitle">
           Pon a prueba tu vocabulario en ingles con preguntas de opcion multiple
         </p>
+
+        <div className="home-word-count">
+          <span className="word-count-number">{WORDS.length.toLocaleString()}</span>
+          <span className="word-count-label">palabras en el diccionario</span>
+        </div>
+
         <div className="home-features">
           <div className="feature">
             <span className="feature-icon">🎯</span>
@@ -28,6 +35,9 @@ export const HomeScreen = () => {
         </div>
         <button className="start-button" onClick={() => navigate("/game")}>
           Comenzar Juego
+        </button>
+        <button className="wordlist-button" onClick={() => navigate("/words")}>
+          📖 Ver lista completa de palabras
         </button>
       </div>
     </div>

@@ -77,3 +77,49 @@
 .start-button:active {
   transform: translateY(0);
 }
+
+.home-word-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-primary-light);
+}
+
+.word-count-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.word-count-label {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+.wordlist-button {
+  width: 100%;
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  background: transparent;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.75rem;
+}
+
+.wordlist-button:hover {
+  background: var(--color-primary-light);
+  transform: translateY(-2px);
+}
+
+.wordlist-button:active {
+  transform: translateY(0);
+}
